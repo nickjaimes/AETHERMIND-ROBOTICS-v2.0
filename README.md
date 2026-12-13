@@ -549,3 +549,14 @@ Examples |
 Contribute
 
 </div>
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. Conscious Robotic Systems with Ethical Embodiment`
+2. `2. HEALTH CARE AND CARE GIVER ROBOTICS`
+3. `3. SECURITY ROBOTICS`
+4. `4. INDUSTRIAL AND VEHICLE MECHANIC ROBOTICS`
+5. `5. SEARCH AND RESCUE ROBOTICS`
+6. `6. CHEMIST ROBOTIC`
